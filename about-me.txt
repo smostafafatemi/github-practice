@@ -1,1 +1,3 @@
 mostafa. I want learning Github.
+I am learning Git and GitHub.
+This is my first practice repository.
